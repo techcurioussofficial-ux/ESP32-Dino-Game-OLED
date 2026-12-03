@@ -25,6 +25,14 @@ Two physical push buttons provide game controls, while a buzzer generates sound 
 
 The game works completely offline. No Wi-Fi or internet connection is required.
 
+## 📸 Project Preview
+
+![ESP32 Dino Game Setup](Images/ESP32%20Dino%20Game%20OLED%20Tutorial%20Setup.png)
+
+## 🔌 Wiring Diagram
+
+![ESP32 Dino Game Wiring](Images/connections%27s.png)
+
 ## ✨ Features
 
 - Chrome-style pixel dinosaur graphics
