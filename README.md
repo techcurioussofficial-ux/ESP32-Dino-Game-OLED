@@ -33,6 +33,14 @@ The game works completely offline. No Wi-Fi or internet connection is required.
 
 ![ESP32 Dino Game Wiring](Images/connections%27s.png)
 
+## 🏭 PCB Design & Manufacturing
+
+For projects that require custom PCBs, JLCPCB offers [PCB Layout Services](https://jlcpcb.com?from=tclo) to help turn circuit schematics into manufacturing-ready PCB files.
+
+The completed files can then be used to order PCB fabrication or assembly through JLCPCB.
+
+New users can get up to **$123 in coupons** after registration. You can also claim an additional discount coupon for the PCB Layout Service through the [JLCPCB Coupon Center](https://jlcpcb.com/coupon-center?from=tclo_coupon).
+ 
 ## ✨ Features
 
 - Chrome-style pixel dinosaur graphics
